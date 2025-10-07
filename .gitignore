@@ -1,0 +1,11 @@
+
+node_modules/
+dist/
+.env
+.DS_Store
+*.log
+.vscode/
+*.pem
+/private_keys/
+uploads/
+/.mono_repo_cache/
